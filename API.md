@@ -1,5 +1,5 @@
 Add new vacancy
-{'Vacancy': {
+`{'Vacancy': {
       'Title': 'Vacancy1',
       'IndustryId': 1,
       'LevelIds': [1, 3],
@@ -38,4 +38,4 @@ Add new vacancy
       'ParentVacancyId': 0,
       'TagIds': [1, 2, 3, 3, 5]    
    }
-}
+}`
