@@ -4,7 +4,7 @@
           'LevelIds': [1, 3],
           'Description': 'Some description of vacancy',
           'DepartmentId': 1,
-          'LocationId': 1,
+          'LocationIds': [1, 3],
           'ResponsibleId': 1,
           'LanguageSkill': {'LanguageId' : 1, 'LanguageLevel': 1},
           'RequiredSkillIds': [1, 2, 3, 4, 5],
