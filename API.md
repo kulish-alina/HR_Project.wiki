@@ -16,7 +16,7 @@
 	"salaryMax": 500,
 	"typeOfEmployment": 1,
 	"startDate": "20.04.2016",
-	"endtDate": "20.04.2016",
+	"endDate": "20.04.2016",
 	"deadlineDate": "20.04.2016",
 	"canditatesProgress": [{
 		"vacancyStageInfo": {
