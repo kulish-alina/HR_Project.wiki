@@ -1,6 +1,4 @@
-{
-
-	"title": "Vacancy1",
+{ "title": "Vacancy1",
 	"industryId": 1,
 	"levelIds": [1, 3],
 	"description": "Some description of vacancy",
@@ -58,5 +56,4 @@
 		"file": "File"
 	}],
 	"parentVacancyId": null,
-	"tagIds": [1, 2, 3, 3, 5]
-}
+	"tagIds": [1, 2, 3, 3, 5] }
