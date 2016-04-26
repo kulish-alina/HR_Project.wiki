@@ -22,7 +22,7 @@
 	"tagIds": [1, 2, 3, 3, 5] 
 }
 
-`{
+
   countries : {
     "title":"Ukraine",
     "id":1,
@@ -153,4 +153,3 @@
     "editTime":"21.04.2016",
     "state":1
   }
-}`
