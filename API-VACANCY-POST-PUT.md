@@ -1,4 +1,5 @@
 { 
+
     "title": "Vacancy1",
 	"industryId": 1,
 	"levelIds": [1, 3],
