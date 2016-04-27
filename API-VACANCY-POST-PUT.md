@@ -8,16 +8,16 @@
 	"locationIds": [1, 3],
 	"responsibleId": 1,
 	"languageSkill": {
-		"LanguageId": 1,
-		"LanguageLevel": 1
+		"languageId": 1,
+		"languageLevel": 1
 	},
 	"requiredSkillIds": [1, 2, 3, 4, 5],
 	"salaryMin": 200,
 	"salaryMax": 500,
 	"typeOfEmployment": 1,
-	"startDate": "20.04.2016",
-	"endDate": "20.04.2016",
-	"deadlineDate": "20.04.2016",
+	"startDate": "2010-04-10T14:12:07",
+	"endDate": "2010-04-20T14:12:07",
+	"deadlineDate": "2010-04-27T14:12:07",
 	"canditatesProgress": [{
 		"vacancyStageInfo": {
 			"vacancyStage": {
