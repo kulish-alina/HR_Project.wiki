@@ -19,7 +19,6 @@
 	"endDate": "2010-04-20T14:12:07",
 	"deadlineDate": "2010-04-27T14:12:07",
 	"canditatesProgress": [{
-		"vacancyStageInfo": {
 			"vacancyStage": {
 				"vacancyId": 0,
 				"stageId": 1,
@@ -32,16 +31,15 @@
 			}
 		}
 	}, {
-		"vacancyStageInfo": {
-			"vacancyStage": {
-				"vacancyId": 1,
-				"stageId": 1,
-				"order": 1,
-				"isCommentRequired": true
-			},
-			"candidateId": 2,
-			"comment": {
-				"message": "Some message"
+		"vacancyStage": {
+		     "vacancyId": 1,
+		     "stageId": 1,
+		     "order": 1,
+		     "isCommentRequired": true
+		},
+		"candidateId": 2,
+		"comment": {
+		      "message": "Some message"
 			}
 		}
 	}],
