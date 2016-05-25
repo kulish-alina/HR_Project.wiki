@@ -153,4 +153,17 @@
     "editTime":"2010-04-02T14:12:07",
     "state":1
   }
+  users: {
+          lastName     : 'Antonov',		   }
+          firstName    : 'Dmitriy',		 
+          middleName   : 'Valentinovich',		 
+          isMale       : 'true',		       
+          birthDate    : '07.06.1989',		
+          location     : 'Dnniepropetrovsk',		
+          email        : 'antonov@mail.be',		
+          skype        : 'antonov_skype',		
+          login        : 'dant',		
+          role         : 'Manager',		
+          phoneNumbers : ['380680686868', '380505055505']		
+}
 ```
