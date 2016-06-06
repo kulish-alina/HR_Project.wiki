@@ -9,7 +9,7 @@
 
    **url:** /api/candidates/search
 
-   **data:** search condition
+   **data:** [search condition]
 
    **response**: [pagination response]
 
