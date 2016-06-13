@@ -12,6 +12,7 @@ Request
 
 Returns 
 
+     [
          {
             "id" : 1,
             "createdOn" : "2016-04-10T14:12:07",
@@ -22,7 +23,9 @@ Returns
             "eventTypeId" : null,
             "vacancyId" : null,
             "candidateId" : null
-         }
+         },
+         ...
+     ]
         
 ***
 
