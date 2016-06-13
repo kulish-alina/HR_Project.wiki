@@ -4,6 +4,9 @@ Upload (HttpPost method)
 
 Returns 
 `{
+    "id" : 1,
+    "createdOn" : "2010-04-10T14:12:07",
+    "state" : 2,
     "filePath" : "Uploads/2016/24/2someFile.odt",
     "description" : "some description",
     "size" : 12456
