@@ -4,8 +4,8 @@ Upload (HttpPost method)
 
 Returns 
 `{
-    "filePath" : "Uploads/2016/24/2someFile.odt"
-    "description" : "some description"
+    "filePath" : "Uploads/2016/24/2someFile.odt",
+    "description" : "some description",
     "size" : 12456
 }`
 
