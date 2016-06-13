@@ -13,20 +13,20 @@ DELETE
 **api/file/{fileId}**
 delete file
 
-returns 
-````{
+Returns
+`{
      "id" : 1 //deleted file id
-}````
+}`
 
-POST
+DELTE(Use HTTPPOST method)
 **api/file/removeGroup**
 delete group of files
-````
+`
 {
 [1,2,4] //files which are supposed to be deleted
-}````
+}`
 
-********returns ********
-````{
+Returns
+`{
     [1,2,4] //deleted files ids
-}````
+}`
