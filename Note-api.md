@@ -20,12 +20,14 @@ Add (HttpPost method)
 **api/note/**
 
 Request
+
           {
               "message" : "Don't forget to wash up hands",
               "userId" : 1
           }
 
 Returns 
+
           {
               "id" : 1,
               "createdOn" : "2010-04-10T14:12:07",
@@ -38,7 +40,7 @@ Returns
 
 Edit (HttpPut method)
 
-**api/note/**
+**api/note/{noteId}**
 
 Request
 
