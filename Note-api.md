@@ -18,7 +18,7 @@ Returns
 
 ***
 
-Upload (HttpPost method)
+Add (HttpPost method)
 
 **api/note/**
 
