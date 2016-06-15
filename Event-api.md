@@ -62,7 +62,7 @@ Returns
 
 Edit (HttpPut method)
 
-**api/note/{eventId}**
+**api/event/{eventId}**
 
 Request
 
