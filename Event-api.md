@@ -28,8 +28,8 @@ Get by parameters (HttpPost method)
 Request
 
           {
-              "startDate" : 2016-04-10T14:12:07,
-              "endDate" : 2016-04-15T14:12:07,
+              "startDate" : "2016-04-10T14:12:07",
+              "endDate" : "2016-04-15T14:12:07",
               "userIds" : [1,2,4],
           }
 
