@@ -90,9 +90,6 @@ data model of candidate in json format (**[candidate entity]**), **example**:
 }
 ```
 
-**fields of candidate short form:**
-
-
 **search condition:**
 ```
 {
@@ -112,9 +109,8 @@ data model of candidate in json format (**[candidate entity]**), **example**:
 }
 ```
 
-**candidate search condition:**
+**candidate fields for search condition:**
 ```
-{
   firstName: [string],
   lastName: [string],
   locationIds: [List<int> - ids of locations]
@@ -128,5 +124,4 @@ data model of candidate in json format (**[candidate entity]**), **example**:
   maxSalary: [int],
   currencyId: [int],
   languageSkills: [List<LanguageSkills>{languageId:[int], languageLevel:[int] /*languageLevel can be null*/}]
-}
 ```
