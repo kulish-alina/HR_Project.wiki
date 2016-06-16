@@ -1,8 +1,8 @@
-* _get one full candidate_ - get request:
+* _get one candidate_ - get request:
 
    **url:** /api/candidates/[candidate id]
 
-   **response**: [candidate entity] with all fields
+   **response**: [candidate entity] 
 
 
 * _get several candidates_ - post request:
@@ -19,7 +19,7 @@
 
    **data:** [candidate entity]
 
-   **response**: saved [candidate entity] in full form
+   **response**: saved [candidate entity]
 
 
 * _save new candidate_ - post request:
@@ -28,15 +28,14 @@
 
    **data:** [candidate entity]
 
-   **response**: saved [candidate entity] in full form
+   **response**: saved [candidate entity]
 
-
-data model of candidate in json format (**[candidate entity]**) with all fields (**full form**), **example**:
+data model of candidate in json format (**[candidate entity]**), **example**:
 ```
 {
-   "firstName":"Вячеслав", // string
+   "firstName":"Вячеслав", // string, not nullable
    "middleName":"Вукол", //string
-   "lastName":"Новиков", //string
+   "lastName":"Новиков", //string, not nullable
    "education":"hcomgrgwf aqhgi", //string
    "isMale":true, //boolean
    "birthDate":"1995-06-02T15:17:26.427", //dateTime as string
@@ -56,7 +55,13 @@ data model of candidate in json format (**[candidate entity]**) with all fields 
    "startExperience":"2010-06-02T15:17:26.427", //dateTime as string
    "description":"Редактор", //string
    "locationId":8, //int, id of referenced location
-   "relocationAgreement":true, //boolean
+   "relocationAgreement": {
+      candidateId: 1,//int, id od this candidate
+      relocationLocations : [{ //list of cities for each country of relocation agreement
+        countryId : 1, //id of relocation agreement country,
+        locationIds: [1, 2, 3]//ids of cities in relocation agreement country
+      }
+    }],
    "skillIds":[9], //array of ids, referenced to skills (ints)
    "phoneNumbers": //array of pnoneNumber objects
       [{
@@ -105,3 +110,23 @@ data model of candidate in json format (**[candidate entity]**) with all fields 
   size: [count of objects in one page],
   candidates: [array of [candidate entity] in short form]
 }
+```
+
+**candidate search condition:**
+```
+{
+  firstName: [string],
+  lastName: [string],
+  locationIds: [List<int> - ids of locations]
+  readyToRelocate: [boolean],
+  industryId: [int],
+  isMale: [boolean],
+  minAge: [int],
+  maxAge: [int],
+  startExperience : [date],
+  minSalary: [int],
+  maxSalary: [int],
+  currencyId: [int],
+  languageSkills: [List<LanguageSkills>{languageId:[int], languageLevel:[int] /*languageLevel can be null*/}]
+}
+```
