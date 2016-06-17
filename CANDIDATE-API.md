@@ -55,13 +55,13 @@ data model of candidate in json format (**[candidate entity]**), **example**:
    "startExperience":"2010-06-02T15:17:26.427", //dateTime as string
    "description":"Редактор", //string
    "locationId":8, //int, id of referenced location
-   "relocationAgreement": {
-      candidateId: 1,//int, id od this candidate
-      relocationLocations : [{ //list of cities for each country of relocation agreement
+   "relocationAgreement" : true, //bool
+   "relocationPlaces" : [{ //list of cities for each country of relocation agreement
         countryId : 1, //id of relocation agreement country,
         locationIds: [1, 2, 3]//ids of cities in relocation agreement country
-      }
-    }],
+      },
+     ...
+   ],
    "skillIds":[9], //array of ids, referenced to skills (ints)
    "phoneNumbers": //array of pnoneNumber objects
       [{
