@@ -114,7 +114,7 @@ data model of candidate in json format (**[candidate entity]**), **example**:
   firstName: [string],
   lastName: [string],
   locationIds: [List<int> - ids of locations]
-  readyToRelocate: [boolean],
+  relocationAgreement: [boolean],
   industryId: [int],
   isMale: [boolean],
   minAge: [int],
