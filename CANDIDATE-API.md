@@ -58,7 +58,7 @@ data model of candidate in json format (**[candidate entity]**), **example**:
    "relocationAgreement" : true, //bool
    "relocationPlaces" : [{ //list of cities for each country of relocation agreement
         countryId : 1, //id of relocation agreement country,
-        locationIds: [1, 2, 3]//ids of cities in relocation agreement country
+        cityId: 1,//id of city in relocation agreement country, can be null
       },
      ...
    ],
