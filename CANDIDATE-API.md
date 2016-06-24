@@ -123,5 +123,7 @@ data model of candidate in json format (**[candidate entity]**), **example**:
   minSalary: [int],
   maxSalary: [int],
   currencyId: [int],
-  languageSkills: [List<LanguageSkills>{languageId:[int], languageLevel:[int] /*languageLevel can be null*/}]
+  languageSkills: [List<LanguageSkills>{languageId:[int], languageLevel:[int] /*languageLevel can be null*/}],
+  position : [string] //candidate.position,
+  technologies : [string] // candidate.skills || candidate.tags 
 ```
