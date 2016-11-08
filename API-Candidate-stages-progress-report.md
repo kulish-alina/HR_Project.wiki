@@ -23,7 +23,8 @@
 The result of requests will be like this:
 
        [
-          {
+          [
+             {
               "candidateId" : 1,
               "candidateFirstName" : "Nick",
               "candidateLastName" : "SuperNick",
@@ -40,4 +41,5 @@ The result of requests will be like this:
               ]
           },
           ...
+          ]
        ]
